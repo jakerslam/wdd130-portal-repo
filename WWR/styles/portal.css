@@ -1,0 +1,169 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color: #111;
+  background-color: #f6f4f0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f6f4f0;
+}
+
+.portal-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: #fff;
+  border-bottom: 1px solid #d8d3cc;
+}
+
+.logo-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logo-block {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid #d8d3cc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  background: #fff;
+}
+
+.tagline {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #5a5854;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-size: 0.9rem;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  border-color: #111;
+}
+
+.portal-grid {
+  max-width: 980px;
+  margin: 24px auto 40px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dcd8d0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h1,
+.card h2 {
+  margin-top: 0;
+}
+
+.card ul {
+  padding-left: 18px;
+  margin: 12px 0 0;
+  color: #333;
+}
+
+.timeline ol {
+  padding-left: 18px;
+  margin: 10px 0 0;
+}
+
+.challenge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.challenge-list article {
+  border: 1px solid #e4e0da;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fdfdfb;
+}
+
+.challenge-list h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.challenge-list a {
+  color: #111;
+  font-weight: 600;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+textarea {
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  padding: 8px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+button {
+  max-width: 140px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+}
+
+button:hover,
+button:focus-visible {
+  background: #222;
+}
+
+.portal-footer {
+  text-align: center;
+  padding: 20px 0 32px;
+  font-size: 0.85rem;
+  color: #5a5a5a;
+}
+
+@media (max-width: 600px) {
+  .portal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

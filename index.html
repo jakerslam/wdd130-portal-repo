@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WWR/WDD130 Portal</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="logo-block">
+        <img src="logo.svg" alt="Portal logo" class="logo" />
+        <div>
+          <h1>Course Portal</h1>
+          <p class="tagline">Weekly check-ins, project links, and quick notes.</p>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="WWR.html">WWR</a>
+        <a href="ice.html">ICE</a>
+        <a href="about.html">About Me</a>
+        <a href="client_report.html">Client Report</a>
+      </nav>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel hero">
+        <h2>New portal launch</h2>
+        <p>
+          This page gives me one place to jump into Whitewater Rafting content,
+          ICE challenges, and my personal notes for the WDD130 course. Everything
+          is built with reusable cards so I can clone the layout for future
+          weeks.
+        </p>
+        <ul>
+          <li><a href="WWR/index.html">Home page tour</a> (WWR experience)</li>
+          <li><a href="client_report.html">Client Report</a></li>
+          <li><a href="ice/apostle_spotlight/index.html" target="_blank" rel="noopener">ICE Week 5 spotlight</a></li>
+          <li><a href="ice/favorite_devo/favdevo.html" target="_blank" rel="noopener">ICE Week 6 favorite devotional</a></li>
+          <li><a href="ice/valentines/index.html" target="_blank" rel="noopener">ICE Week 6 holiday page</a></li>
+          <li>Quick links to learning resources and the class calendar</li>
+        </ul>
+      </section>
+
+      <section class="panel about" id="about">
+        <h2>About Me</h2>
+        <h3>Design focus</h3>
+        <p>I prioritize clarity, accessibility, and a neutral palette so the
+          story stays readable on every device.</p>
+        <h4>Tools I use</h4>
+        <p>VS Code, Chrome DevTools, Figma, and a local web server for testing.</p>
+        <h5>Mentor notes</h5>
+        <p>Ping the instructor via Canvas DM when I’m stuck on layout or forms.</p>
+        <h6>Weekly goal</h6>
+        <p>Ship one ICE page and one WDD130 project with clean HTML/CSS every week.</p>
+      </section>
+
+      <section class="panel gallery" id="WWR">
+        <h2>Featured media</h2>
+        <img src="WWR/images/hero.png" alt="Paddle photo" />
+        <p>
+          imagery pulled from the Colorado rafting site reinforces the outdoor
+          brand while keeping file sizes small for quick loading.
+        </p>
+        <table>
+          <caption>Recent deliverables</caption>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Focus skill</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Site plan</td>
+              <td>Layout / typography</td>
+              <td>Approved</td>
+            </tr>
+            <tr>
+              <td>ICE Apostles</td>
+              <td>Responsive cards</td>
+              <td>In progress</td>
+            </tr>
+            <tr>
+              <td>New portal</td>
+              <td>Navigation + grid</td>
+              <td>Published</td>
+            </tr>
+            <tr>
+              <td>ICE Favorite Devotional</td>
+              <td>Table + form styling</td>
+              <td>Published</td>
+            </tr>
+            <tr>
+              <td>ICE Holiday Page</td>
+              <td>CSS page styling</td>
+              <td>Published</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="panel contact">
+        <h2>Contact check-in</h2>
+        <p>Use this quick note card to capture what I’m working on or to share
+          feedback with myself and the instructor.</p>
+        <form>
+          <label for="name-input">Your name</label>
+          <input type="text" id="name-input" name="name" placeholder="Jordan" required />
+
+          <label for="email-input">Email</label>
+          <input type="email" id="email-input" name="email" placeholder="you@example.com" />
+
+          <label for="mood">Current focus</label>
+          <select id="mood">
+            <option value="design">Design polish</option>
+            <option value="code">HTML/CSS</option>
+            <option value="test">Testing / review</option>
+          </select>
+
+          <label class="checkbox">
+            <input type="checkbox" checked />
+            Ready to submit this week's ICE work
+          </label>
+
+          <button type="submit">Save note</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 Portfolio portal | built with WDD130 concepts.</p>
+    </footer>
+  </body>
+</html>

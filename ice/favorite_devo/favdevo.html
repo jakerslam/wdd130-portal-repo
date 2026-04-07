@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+          <section>
+            <h2>Table of Favorites</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Speaker</th>
+                  <th>Title</th>
+                  <th>Location</th>
+                  <th>Year</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>President Russell M. Nelson</td>
+                  <td>The Love of God</td>
+                  <td>Salt Lake City, Utah</td>
+                  <td>2023</td>
+                </tr>
+                <tr>
+                  <td>Elder Dieter F. Uchtdorf</td>
+                  <td>Be of Good Cheer</td>
+                  <td>Salt Lake City, Utah</td>
+                  <td>2017</td>
+                </tr>
+                <tr>
+                  <td>Sister Jean B. Bingham</td>
+                  <td>Where Do You Find Joy?</td>
+                  <td>Salt Lake City, Utah</td>
+                  <td>2024</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section>
+            <h2>Form to add more</h2>
+            <p>Use this form to add another devotional entry.</p>
+            <form action="#" method="post">
+              <div>
+                <label for="speaker">Speaker</label>
+                <input id="speaker" name="speaker" type="text" placeholder="Name" required />
+              </div>
+              <div>
+                <label for="title">Title</label>
+                <input id="title" name="title" type="text" placeholder="Devotional title" required />
+              </div>
+              <div>
+                <label for="location">Location</label>
+                <input id="location" name="location" type="text" placeholder="City, State" required />
+              </div>
+              <div>
+                <label for="year">Year</label>
+                <input id="year" name="year" type="number" min="1900" max="2100" placeholder="Year" required />
+              </div>
+              <button type="submit">Save devotional</button>
+            </form>
+          </section>
+
+      </div>
+    </main>
+  </div>
+</body>
+</html>

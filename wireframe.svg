@@ -1,0 +1,10 @@
+<svg width="320" height="220" viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" aria-label="Portal wireframe">
+  <rect x="8" y="8" width="304" height="36" fill="none" stroke="#0b1220" stroke-width="2" />
+  <text x="20" y="30" font-family="Verdana" font-size="12" fill="#0b1220">Header: logo + title</text>
+  <rect x="8" y="52" width="304" height="30" fill="none" stroke="#0b1220" stroke-width="2" />
+  <text x="20" y="73" font-family="Verdana" font-size="12" fill="#0b1220">Nav (Home, WWR, ICE, About)</text>
+  <rect x="8" y="92" width="304" height="104" fill="none" stroke="#0b1220" stroke-width="2" />
+  <text x="20" y="111" font-family="Verdana" font-size="12" fill="#0b1220">Main grid with hero, about, gallery, form</text>
+  <rect x="8" y="206" width="304" height="14" fill="none" stroke="#0b1220" stroke-width="2" />
+  <text x="20" y="216" font-family="Verdana" font-size="12" fill="#0b1220">Footer</text>
+</svg>

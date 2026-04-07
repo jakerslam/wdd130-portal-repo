@@ -1,0 +1,22 @@
+Layout notes:
+- The portal is structured with a horizontal header (logo + navigation) and a two-column grid for the main story and supporting cards.
+- The timeline panel uses the same “section-boundary” card look as the First Presidency cards for consistent width and padding.
+- Headings progress from h1 (title in the header) down through h6 in the about card so the page demonstrates a rich hierarchy.
+
+Palette:
+- Deep navy (#070a1a) background to keep focus on content.
+- Soft creams (#fdfcf8 and #f8f6f0) for card surfaces to mimic paper.
+- Accent teal (#2dd4bf) for links/buttons and gradient in the mini logo.
+- Muted charcoal (#2d2d2d) for body copy with a cooler #5a5a5a secondary tint.
+
+Typography:
+- Primary: “Space Grotesk” for headlines and nav items.
+- Secondary: “Source Sans 3” for body paragraphs and captions.
+
+Wireframe:
+1. Header: logo block left, tagline + nav right, sits above the grid.
+2. Main grid: a wide hero panel, a multi-headings about card, a gallery/table card, and a contact card spanning two rows; they all share the same border radius and max width.
+3. Footer: simple text center aligned beneath the grid.
+
+Assets:
+- Logo: simple SVG block with gradient square and “Portal” text so it can be reused anywhere.

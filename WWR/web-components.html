@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form on Hero Image | Web Components</title>
+    <link rel="stylesheet" href="styles/web-components.css">
+  </head>
+  <body>
+    <main>
+      <h1>Form on Hero Image (Customized)</h1>
+
+      <section class="bg-img" aria-label="Rafting sign-up hero">
+        <form class="container" action="#" method="post">
+          <h2>Quick Trip Sign-Up</h2>
+
+          <label for="name">Name</label>
+          <input id="name" type="text" name="name" placeholder="Jordan Lee" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="jordan@email.com" required>
+
+          <label for="date">Preferred Date</label>
+          <input id="date" type="date" name="date" required>
+
+          <label for="level">Experience Level</label>
+          <div class="row">
+            <label><input type="radio" name="level" value="new" checked> New</label>
+            <label><input type="radio" name="level" value="intermediate"> Intermediate</label>
+            <label><input type="radio" name="level" value="advanced"> Advanced</label>
+          </div>
+
+          <label for="group">Group Size</label>
+          <select id="group" name="group">
+            <option>1-2</option>
+            <option>3-5</option>
+            <option>6-8</option>
+            <option>9+</option>
+          </select>
+
+          <label for="budget">Budget (per person)</label>
+          <div class="row">
+            <input id="budget" type="range" name="budget" min="50" max="250" step="25" value="125">
+            <span id="budgetValue">$125</span>
+          </div>
+
+          <label for="password">Create a Passcode</label>
+          <div class="row">
+            <input id="password" type="password" name="password" placeholder="8+ characters" required>
+            <button class="tiny" type="button" id="togglePw">Show</button>
+          </div>
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any allergies or trip goals?"></textarea>
+
+          <label class="row">
+            <input type="checkbox" name="updates" checked>
+            Send me trip updates
+          </label>
+
+          <button type="submit" class="btn">Request Info</button>
+          <p class="hint">I adjusted layout, added new fields, and added small interactions.</p>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      const budget = document.getElementById("budget");
+      const budgetValue = document.getElementById("budgetValue");
+      const togglePw = document.getElementById("togglePw");
+      const password = document.getElementById("password");
+
+      budget.addEventListener("input", () => {
+        budgetValue.textContent = `$${budget.value}`;
+      });
+
+      togglePw.addEventListener("click", () => {
+        const isHidden = password.type === "password";
+        password.type = isHidden ? "text" : "password";
+        togglePw.textContent = isHidden ? "Hide" : "Show";
+      });
+    </script>
+  </body>
+</html>

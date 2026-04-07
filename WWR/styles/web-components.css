@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f4f5;
+  color: #1c2b2d;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+h1 {
+  margin: 0 0 20px;
+}
+
+.bg-img {
+  background-image: url("../images/hero.png");
+  min-height: 420px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.container {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 330px;
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.container h2 {
+  margin: 0 0 10px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #f1f1f1;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #177e89;
+  background-color: #e7f4f3;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 400;
+}
+
+.row input[type="range"] {
+  flex: 1;
+}
+
+.row input[type="radio"],
+.row input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+#budgetValue {
+  min-width: 60px;
+  text-align: right;
+  font-weight: 700;
+}
+
+.btn {
+  background-color: #177e89;
+  color: white;
+  padding: 14px 16px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background-color: #0f6a73;
+}
+
+.tiny {
+  border: none;
+  background: #e7f4f3;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #425b5d;
+  margin: 10px 0 0;
+}
+
+@media (max-width: 900px) {
+  .bg-img {
+    min-height: 520px;
+  }
+
+  .container {
+    position: static;
+    width: 100%;
+    margin: 20px;
+  }
+}

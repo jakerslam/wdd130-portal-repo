@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WDD130 Portal</title>
+    <link rel="stylesheet" href="styles/portal.css" />
+  </head>
+  <body>
+    <header class="portal-header">
+      <div class="logo-stack">
+        <div class="logo-block">
+          <span>Portal</span>
+        </div>
+        <p class="tagline">Weekly work log · WDD130</p>
+      </div>
+      <nav aria-label="Primary portal navigation">
+        <a href="index.html">Portal</a>
+        <a href="WWR/index.html">WWR</a>
+        <a href="ice.html">ICE</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </header>
+
+    <main class="portal-grid">
+      <section class="card hero">
+        <h1>Portal Page</h1>
+        <p>
+          This portal keeps every WDD130 milestone in one spot. Open the links,
+          review the little write-ups, and you can zip this folder for weekly
+          submission.
+        </p>
+        <ul>
+          <li><a href="index.html">WWR homepage—responsive hero + cards</a></li>
+          <li><a href="site-plan-rafting.html">Site plan—content structure and sitemap</a></li>
+          <li><a href="web-components.html">Web components research</a></li>
+          <li><a href="ice/apostle_spotlight/index.html">ICE Week 5 Spotlight</a></li>
+          <li><a href="../ice/favorite_devo/favdevo.html">ICE Week 6 Favorite Devotional</a></li>
+          <li><a href="../ice/valentines/index.html">ICE Week 6 Holiday Page</a></li>
+        </ul>
+      </section>
+
+      <section class="card wwr" id="wwr">
+        <h2>Current WWR work</h2>
+        <p>
+          These foundations stretch my layout and responsive skills. Each link
+          opens the live version in a new tab so you can preview the experience.
+        </p>
+        <div class="challenge-list">
+          <article>
+            <h3>WWR homepage</h3>
+            <p>Responsive hero, cards, and supporting sections for Colorado rafting.</p>
+            <p><a href="WWR/index.html" target="_blank" rel="noopener">View WWR homepage</a></p>
+          </article>
+          <article>
+            <h3>Site plan</h3>
+            <p>Content strategy notes and documented sitemap for the rafting site.</p>
+            <p><a href="WWR/site-plan-rafting.html" target="_blank" rel="noopener">View site plan</a></p>
+          </article>
+          <article>
+            <h3>Web components</h3>
+            <p>Research notes and examples of reusable interface pieces.</p>
+            <p><a href="WWR/web-components.html" target="_blank" rel="noopener">View components page</a></p>
+          </article>
+          <article>
+            <h3>ICE Apostles</h3>
+            <p>Featured ICE Week 5 project with responsive leader cards.</p>
+            <p><a href="ice/apostle_spotlight/index.html" target="_blank" rel="noopener">View apostles page</a></p>
+          </article>
+          <article>
+            <h3>ICE Favorite Devotional</h3>
+            <p>Week 6 table-and-form challenge using a devotional topic layout.</p>
+            <p><a href="../ice/favorite_devo/favdevo.html" target="_blank" rel="noopener">View favorite devotional page</a></p>
+          </article>
+          <article>
+            <h3>ICE Holiday Page</h3>
+            <p>Week 6 CSS-only challenge with themed holiday styling and responsive tweaks.</p>
+            <p><a href="../ice/valentines/index.html" target="_blank" rel="noopener">View holiday page</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card timeline">
+        <h2>Timeline</h2>
+        <ol>
+          <li>Week 1: Project plan and home grid</li>
+          <li>Week 3: Site plan details and notes</li>
+          <li>Week 5: ICE apostles + portal page</li>
+          <li>Week 6: Favorite devotional table/form + holiday page styling</li>
+        </ol>
+      </section>
+
+      <section class="card about">
+        <h2>About this portfolio</h2>
+        <p>
+          HTML and CSS hand-written without external frameworks. Layout relies
+          on simple grids, modest padding, and the same border radius across cards.
+        </p>
+        <p>
+          The two-column grid keeps things tidy on desktops and stacks cleanly
+          on phones so the inspector can read everything at a glance.
+        </p>
+      </section>
+
+      <section class="card contact">
+        <h2>Notes</h2>
+        <p>Drop your comment below before submitting if you reviewed every link.</p>
+        <form>
+          <label for="note">Quick note</label>
+          <textarea id="note" rows="3" placeholder="today I fixed..."></textarea>
+          <button type="submit">Save</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="portal-footer">
+      <p>WDD130 · Week 5 portal | Jacob Haslam</p>
+    </footer>
+  </body>
+</html>

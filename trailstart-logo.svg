@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="title desc">
+  <title id="title">TrailStart logo</title>
+  <desc id="desc">Simple mountain logo with TrailStart text.</desc>
+  <rect width="420" height="120" rx="18" fill="#f8f6f0"/>
+  <g transform="translate(20 12)">
+    <path d="M25 78 60 18 95 78Z" fill="#1f4d3a"/>
+    <path d="M70 78 105 28 140 78Z" fill="#2f6d4f"/>
+    <path d="M52 32 60 18 68 32Z" fill="#f4f3ef"/>
+    <path d="M97 40 105 28 113 40Z" fill="#f4f3ef"/>
+    <path d="M10 84h145v6H10z" fill="#c7742e"/>
+    <text x="168" y="54" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#1f4d3a">TrailStart</text>
+    <text x="170" y="78" font-family="Arial, sans-serif" font-size="14" fill="#3d3d3d">Beginner Weekend Hiking Guides</text>
+  </g>
+</svg>

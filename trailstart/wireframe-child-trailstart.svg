@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">TrailStart child page wireframe</title>
+  <rect width="900" height="600" fill="#ffffff" stroke="#444" stroke-width="2"/>
+  <rect x="20" y="20" width="860" height="70" fill="#f0f0f0" stroke="#666"/>
+  <text x="34" y="62" font-family="Arial, sans-serif" font-size="20">Header: Logo + Site Name + Nav</text>
+
+  <rect x="20" y="110" width="860" height="70" fill="#f7f7f7" stroke="#666"/>
+  <text x="34" y="152" font-family="Arial, sans-serif" font-size="20">Page Banner: Child Page Title + Intro Text</text>
+
+  <rect x="20" y="200" width="860" height="280" fill="#f7f7f7" stroke="#666"/>
+  <text x="34" y="235" font-family="Arial, sans-serif" font-size="18">Main Grid: Content cards (trail details or gear guide)</text>
+  <rect x="40" y="255" width="250" height="200" fill="#ececec" stroke="#888"/>
+  <text x="48" y="360" font-family="Arial, sans-serif" font-size="15">Card 1 (image + text)</text>
+  <rect x="325" y="255" width="250" height="200" fill="#ececec" stroke="#888"/>
+  <text x="333" y="360" font-family="Arial, sans-serif" font-size="15">Card 2 (image + text)</text>
+  <rect x="610" y="255" width="250" height="200" fill="#ececec" stroke="#888"/>
+  <text x="618" y="360" font-family="Arial, sans-serif" font-size="15">Card 3 (image + text)</text>
+
+  <rect x="20" y="500" width="860" height="80" fill="#f7f7f7" stroke="#666"/>
+  <text x="34" y="545" font-family="Arial, sans-serif" font-size="18">Bottom section: FAQ or contact form</text>
+
+  <rect x="20" y="530" width="860" height="50" fill="#f0f0f0" stroke="#666"/>
+  <text x="34" y="562" font-family="Arial, sans-serif" font-size="18">Footer</text>
+</svg>
